@@ -1,5 +1,3 @@
-It's been a while since I set up a django project. Luckily, I had a script file "spacescout_buildout.sh" which serves as a great guidance for me when I try to set up the labstats project.
-
 ### Step 1:
 
 Go to your spacescout_builds directory. If you don't have it, clone this repository and `cd` into it:
