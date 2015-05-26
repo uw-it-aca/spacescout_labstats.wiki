@@ -1,6 +1,6 @@
 It's been a while since I set up a django project. Luckily, I had a script file "spacescout_buildout.sh" which serves as a great guidance for me when I try to set up the labstats project.
 
-Step 1:
+### Step 1:
 
 Go to your spacescout_builds directory. If you don't have it, clone this repository and `cd` into it:
 
@@ -12,13 +12,13 @@ Clone the repository specifically for labstats:
     git clone https://github.com/uw-it-aca/spacescout_labstats
     cd ..
 
-Step 3:
+### Step 2:
 
 Create a virtualenv in the labstats_proj directory:
 
     virtualenv --no-site-packages labstats_proj
 
-Step 4:
+### Step 3:
 
 Copy the configuration file:
 
@@ -46,7 +46,7 @@ Some sample settings: LS_CENTER_LAT = '47.655003' LS_CENTER_LON = '-122.306864' 
 
 Note: If you don't see any of the above setting items, just append it to your local_settings.py file.
 
-Step 5: 
+### Step 4: 
 Install requirements:
 
     cd labstats_proj
@@ -59,7 +59,7 @@ Check if you have the 'run_labstats_daemon' and 'stop_labstats_daemon' commands 
 
 You should have them.
 
-Step 6: 
+### Step 5: 
 Run it.
 
     ./manage.py run_labstats_daemon
@@ -107,7 +107,7 @@ Change the value of 'LOGGING' to the following:
      }
     }
 
-Step 7:
+### Step 6:
 Check if an instance of the labstats daemon is running:
 
     ps ax | grep labstats
