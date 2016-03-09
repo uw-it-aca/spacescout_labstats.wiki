@@ -43,7 +43,7 @@ In a new terminal...
 ### Step 5 run k2:
 
 Make sure you have update the extended info in the django admin.
-k2 api can be accessed directly by https://stf-k2.cac.washington.edu/public/maps-avail.json?noredir=1
+k2 api can be accessed directly by a k2 url that you should ask Craig 
 
     $ ./manage.py run_k2_daemon
 
