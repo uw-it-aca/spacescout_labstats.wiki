@@ -11,3 +11,5 @@ Items:
 - checkout period
 - has_cte_techloan for spots that are updated by this API
 - manuals? - to add
+
+- url to the request / checkout / signup page for an item
